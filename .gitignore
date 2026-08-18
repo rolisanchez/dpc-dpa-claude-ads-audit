@@ -1,0 +1,14 @@
+# Safety net: raw account data must never be committed.
+# Claude Ads only ever writes normalized, source-attributed JSON (in
+# .claude-ads/) and rendered reports (in reports/) — if a raw export,
+# credential file, or customer list ever lands in this repo by accident,
+# these patterns keep it out of git.
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.env
+*credential*
+*token*
+*cookie*
+raw/

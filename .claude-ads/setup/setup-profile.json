@@ -21,17 +21,17 @@
   ],
   "data_sources": [
     {"id": "google-api-1", "kind": "api", "platform": "google", "status": "missing"},
-    {"id": "meta-api-1", "kind": "api", "platform": "meta", "status": "unverified"}
+    {"id": "meta-api-1", "kind": "api", "platform": "meta", "status": "available"}
   ],
   "privacy_class": "confidential",
   "mutation_authority": "approved-plan-required",
   "approver_ids": ["roli.s91+claude@gmail.com"],
   "assumptions": [
     "Regulated category assumed 'dental/oral care' based on operator description; specific health-claim and prohibited-content policies per platform to be verified during the audit, not assumed.",
-    "Currency assumed PYG (Paraguayan Guaraní) with monthly combined spend under 15,000,000 Gs across Google + Meta, per operator estimate; not yet confirmed against billing data.",
+    "Currency for the Google Ads account (984-571-4891) assumed PYG (Paraguayan Guaraní) with monthly combined spend under 15,000,000 Gs, per operator estimate; not yet confirmed against billing data. Correction: the Meta ad account (982599844175451, 'DPCAds') is confirmed billed in USD, not PYG — per-platform currency must be reconciled separately, not summed as one figure.",
     "Account maturity assumed 3–12 months (established) per operator statement; exact campaign start dates not yet confirmed from platform data.",
     "No Google Ads MCP/API tool is available in this environment; the Google Ads data source is recorded as missing and will require an export, screenshots, or a connected credential before that platform can be audited.",
-    "A Meta Ads MCP tool is available in this environment but authentication has not yet been completed in this session; recorded as unverified until an authenticated read succeeds.",
+    "Meta Ads API access verified 2026-08-17: account 982599844175451 ('DPCAds', business 'Dent-Par S.A.') is ACTIVE and queryable. Two other Meta ad accounts are visible under the same access (27443272558634489 — ACTIVE, PYG, no payment method on file; 2237693549690607 — CLOSED, not queryable) but are out of scope unless the operator adds them to account_refs.",
     "Store-visit tracking for the two physical locations is assumed to depend on platform-native store-visit conversion features; eligibility and configuration status are to be confirmed during the audit, not assumed as already set up."
   ],
   "data_lifecycle": {
@@ -60,7 +60,7 @@
     },
     "deletion": {
       "status": "scheduled",
-      "method": "Delete setup profile and run artifacts under .claude-ads/ on local disk after the retention period or on operator request",
+      "method": "Delete setup profile and run artifacts under claude-ads/ on local disk after the retention period or on operator request",
       "verification_required": true,
       "verification_artifact_locator": null
     },
