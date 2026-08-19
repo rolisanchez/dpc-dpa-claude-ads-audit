@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0.0",
+  "account": {
+    "platform": "meta",
+    "account_id": "982599844175451",
+    "name": "DPCAds",
+    "business_name": "Dent-Par S.A."
+  },
+  "window": {
+    "start": "2026-07-19",
+    "end": "2026-08-18"
+  },
+  "currency": "USD",
+  "spend": 460.19,
+  "campaigns": [
+    {
+      "campaign_id": "120250227733510305",
+      "name": "Post: \"Dent-par presente en caaguazu📍🇵🇾🦷 \"",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-08-14T16:22:34-0300",
+      "updated_time": "2026-08-14T16:22:54-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 17.76,
+      "impressions_30d": 32961,
+      "clicks_30d": 1243,
+      "ctr_30d_pct": 3.77,
+      "reach_30d": 24735,
+      "frequency_30d": 1.332565,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120250225398200305",
+      "name": "Instagram post: Las Agujas Dentales Icon Care son...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-08-14T14:09:14-0300",
+      "updated_time": "2026-08-14T14:09:33-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 18.08,
+      "impressions_30d": 26916,
+      "clicks_30d": 435,
+      "ctr_30d_pct": 1.62,
+      "reach_30d": 19317,
+      "frequency_30d": 1.393384,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249728037170305",
+      "name": "Ongoing send message promotion Dent-Par / Dentopar Artículos Odontológicos",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "MESSAGES",
+      "created_time": "2026-07-29T14:37:32-0300",
+      "updated_time": "2026-07-29T14:37:32-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 112.48,
+      "impressions_30d": 73560,
+      "clicks_30d": 1195,
+      "ctr_30d_pct": 1.62,
+      "reach_30d": 18407,
+      "frequency_30d": 3.996306,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249564965780305",
+      "name": "Ongoing send message promotion Dent-Par / Dentopar Artículos Odontológicos",
+      "status": "PAUSED",
+      "effective_status": "PAUSED",
+      "objective": "MESSAGES",
+      "created_time": "2026-07-22T16:08:55-0300",
+      "updated_time": "2026-07-22T18:12:56-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 0.36,
+      "impressions_30d": 266,
+      "clicks_30d": 8,
+      "ctr_30d_pct": 3.01,
+      "reach_30d": 226,
+      "frequency_30d": 1.176991,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249989592310305",
+      "name": "Instagram post: #TBT a octubre de 2025: el...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-08-05T16:16:09-0300",
+      "updated_time": "2026-08-05T16:16:30-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 43.84,
+      "impressions_30d": 26532,
+      "clicks_30d": 594,
+      "ctr_30d_pct": 2.24,
+      "reach_30d": 14397,
+      "frequency_30d": 1.842884,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249988024630305",
+      "name": "Instagram Post",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-08-05T15:05:04-0300",
+      "updated_time": "2026-08-05T15:05:24-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 43.94,
+      "impressions_30d": 50451,
+      "clicks_30d": 1287,
+      "ctr_30d_pct": 2.55,
+      "reach_30d": 29172,
+      "frequency_30d": 1.729432,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249727611140305",
+      "name": "Instagram post: Arti-Spray de la Bausch es un...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-07-29T14:14:33-0300",
+      "updated_time": "2026-07-29T14:14:53-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 43.94,
+      "impressions_30d": 65997,
+      "clicks_30d": 1089,
+      "ctr_30d_pct": 1.65,
+      "reach_30d": 39984,
+      "frequency_30d": 1.650585,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249727573990305",
+      "name": "Instagram post: El contraste fotográfico H1 de la...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-07-29T14:13:02-0300",
+      "updated_time": "2026-07-29T14:13:23-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 69.94,
+      "impressions_30d": 117270,
+      "clicks_30d": 1804,
+      "ctr_30d_pct": 1.54,
+      "reach_30d": 60015,
+      "frequency_30d": 1.954012,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249611378270305",
+      "name": "Instagram post: El Solare Universal Bond de GC es...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-07-24T14:06:09-0300",
+      "updated_time": "2026-07-24T14:06:29-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 83.93,
+      "impressions_30d": 118793,
+      "clicks_30d": 2193,
+      "ctr_30d_pct": 1.85,
+      "reach_30d": 59345,
+      "frequency_30d": 2.001736,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249474687210305",
+      "name": "Instagram post: Las Agujas Dentales Icon Care son...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-07-18T11:56:18-0300",
+      "updated_time": "2026-07-18T11:56:39-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": 25.92,
+      "impressions_30d": 40945,
+      "clicks_30d": 588,
+      "ctr_30d_pct": 1.44,
+      "reach_30d": 24554,
+      "frequency_30d": 1.667549,
+      "conversions_reported": "Not available"
+    },
+    {
+      "campaign_id": "120249237094200305",
+      "name": "Instagram post: Los conos de gutapercha de...",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "created_time": "2026-07-09T14:08:34-0300",
+      "updated_time": "2026-07-09T14:08:56-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": null,
+      "impressions_30d": null,
+      "clicks_30d": null,
+      "ctr_30d_pct": null,
+      "reach_30d": null,
+      "frequency_30d": null,
+      "conversions_reported": null
+    },
+    {
+      "campaign_id": "120248881644090305",
+      "name": "Instagram Post",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "REACH",
+      "created_time": "2026-06-29T12:38:14-0300",
+      "updated_time": "2026-06-29T12:38:52-0300",
+      "bid_strategy": "Highest volume",
+      "spend_30d_usd": null,
+      "impressions_30d": null,
+      "clicks_30d": null,
+      "ctr_30d_pct": null,
+      "reach_30d": null,
+      "frequency_30d": null,
+      "conversions_reported": null
+    },
+    {
+      "campaign_id": "120246861689340305",
+      "name": "Tailored messages campaign 5/29/2026 Campaign",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_ENGAGEMENT",
+      "created_time": "2026-05-29T17:12:26-0300",
+      "updated_time": "2026-05-29T17:12:48-0300",
+      "bid_strategy": null,
+      "spend_30d_usd": null,
+      "impressions_30d": null,
+      "clicks_30d": null,
+      "ctr_30d_pct": null,
+      "reach_30d": null,
+      "frequency_30d": null,
+      "conversions_reported": null
+    }
+  ],
+  "creatives": [
+    {
+      "total_discovered_first_page": 30,
+      "pagination": "additional pages exist beyond the first 30 (next_cursor returned); not fully enumerated this run",
+      "pattern_observed": "Every creative sampled is an auto-imported 'boosted post' asset (Facebook Page post or Instagram post promoted directly), not a purpose-built ad creative authored in Ads Manager",
+      "sample": [
+        {
+          "id": "1455119813080265",
+          "name": "Dent-par presente en caaguazu (boosted Page post)"
+        },
+        {
+          "id": "941788792292645",
+          "name": "Dent-Par / Dentopar (@dentparpy) Instagram post"
+        },
+        {
+          "id": "2752599508445039",
+          "name": "#TBT resina nanohibrida Elora FGM (boosted Instagram post)"
+        }
+      ]
+    }
+  ],
+  "conversions": [],
+  "budgets": [
+    {
+      "campaign_id": "120250227733510305",
+      "type": "daily",
+      "amount": 5.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120250225398200305",
+      "type": "daily",
+      "amount": 5.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249728037170305",
+      "type": "daily",
+      "amount": 6.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249564965780305",
+      "type": "daily",
+      "amount": 4.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249989592310305",
+      "type": "daily",
+      "amount": 4.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249988024630305",
+      "type": "daily",
+      "amount": 4.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249727611140305",
+      "type": "daily",
+      "amount": 4.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249727573990305",
+      "type": "daily",
+      "amount": 5.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249611378270305",
+      "type": "daily",
+      "amount": 6.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249474687210305",
+      "type": "daily",
+      "amount": 4.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120249237094200305",
+      "type": "daily",
+      "amount": 2.0,
+      "currency": "USD"
+    },
+    {
+      "campaign_id": "120248881644090305",
+      "type": "lifetime",
+      "amount": 20.0,
+      "currency": "USD"
+    }
+  ],
+  "measurement": {
+    "datasets_pixels_found": 0,
+    "custom_conversions_found": 0,
+    "custom_audiences": [
+      {
+        "id": "120246861934640305",
+        "name": "Lookalike (PY, 1%) - DPC Insta Audience",
+        "subtype": "LOOKALIKE",
+        "delivery_status": "INACTIVE",
+        "source": "IG engagement"
+      },
+      {
+        "id": "120246861727390305",
+        "name": "Lookalike (PY, 1%) - DPC Insta Audience",
+        "subtype": "LOOKALIKE",
+        "delivery_status": "ACTIVE",
+        "size_lower": 41400,
+        "size_upper": 48700,
+        "source": "IG engagement"
+      },
+      {
+        "id": "120246861721910305",
+        "name": "DPC Insta Audience",
+        "subtype": "PLATFORM",
+        "delivery_status": "ACTIVE",
+        "size_lower": 10900,
+        "size_upper": 12800,
+        "source": "IG engagement"
+      }
+    ],
+    "pages_linked": [
+      {
+        "page_id": "405486236161569",
+        "page_name": "Dent-Par / Dentopar Artículos Odontológicos",
+        "leadgen_tos_accepted": false
+      }
+    ],
+    "delivery_blocking_errors": []
+  }
+}

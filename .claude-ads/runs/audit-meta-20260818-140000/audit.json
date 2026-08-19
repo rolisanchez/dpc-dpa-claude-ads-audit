@@ -1,0 +1,829 @@
+{
+  "schema_version": "1.0.0",
+  "run_manifest": {
+    "schema_version": "1.0.0",
+    "run_id": "audit-meta-20260818-140000",
+    "started_at": "2026-08-18T14:00:00Z",
+    "scopes": [
+      "meta"
+    ],
+    "adapters": [
+      {
+        "platform": "meta",
+        "mode": "live_read"
+      }
+    ],
+    "sources": [
+      "meta-ads-mcp:ads_get_ad_accounts",
+      "meta-ads-mcp:ads_get_ad_entities",
+      "meta-ads-mcp:ads_get_datasets",
+      "meta-ads-mcp:ads_get_customconversions",
+      "meta-ads-mcp:ads_get_ad_account_pages",
+      "meta-ads-mcp:ads_get_ad_account_custom_audiences",
+      "meta-ads-mcp:ads_get_creatives",
+      "meta-ads-mcp:ads_get_errors",
+      "control-registry:control-plane/manifests/control-registry.json@2.0"
+    ],
+    "privacy_class": "confidential",
+    "data_lifecycle": {
+      "schema_version": "1.0.0",
+      "lifecycle_id": "dlc-20260817-190453",
+      "classification": "confidential",
+      "retention": {
+        "minimum_seconds": 7776000,
+        "mode": "operator-defined",
+        "delete_after": "2026-11-15T19:04:53Z",
+        "purpose": "Retain setup profile and audit run artifacts only as long as needed to complete this engagement and support a follow-up re-audit comparison.",
+        "exception_reason": null
+      },
+      "encryption": {
+        "at_rest": "verified",
+        "in_transit": "verified",
+        "evidence_refs": [
+          "local:fdesetup status = 'FileVault is On' (checked 2026-08-17, local disk storage)",
+          "platform-docs:Meta Graph API and Google Ads API require TLS for all requests"
+        ]
+      },
+      "access": {
+        "owner": "roli.s91+claude@gmail.com",
+        "authorized_roles": [
+          "account_owner"
+        ],
+        "access_log_locator": null
+      },
+      "deletion": {
+        "status": "scheduled",
+        "method": "Delete setup profile and run artifacts under claude-ads/ on local disk after the retention period or on operator request",
+        "verification_required": true,
+        "verification_artifact_locator": null
+      },
+      "incident": {
+        "owner": "roli.s91+claude@gmail.com",
+        "reporting_channel": "roli.s91+claude@gmail.com",
+        "status": "not-triggered",
+        "record_locator": null
+      }
+    },
+    "worker_status": {
+      "audit-meta": "completed",
+      "audit-google": "skipped"
+    },
+    "completeness": "partial",
+    "notes": [
+      "Scope: Meta Ads only, per operator request. Google Ads excluded (no connected data source) and will be a separate manual-evidence run.",
+      "meta-health-v1 scoring profile is disabled repository-wide: 'No approved source-grounded control-severity decision set exists; enabling health would invent severity or category weights.' Confirmed via `claude_ads_core status`. This run therefore reports findings and recommendations without a numeric health score.",
+      "Not queried this pass (would need follow-up calls): ad-set-level targeting/overlap detail, commerce catalog existence, UTM parameter presence on creative links, attribution-setting configuration, historical performance trend beyond the 30-day window, IG account linkage (tool temporarily unavailable for this account: 'gradually being rolled out')."
+    ]
+  },
+  "account_snapshot": {
+    "schema_version": "1.0.0",
+    "account": {
+      "platform": "meta",
+      "account_id": "982599844175451",
+      "name": "DPCAds",
+      "business_name": "Dent-Par S.A."
+    },
+    "window": {
+      "start": "2026-07-19",
+      "end": "2026-08-18"
+    },
+    "currency": "USD",
+    "spend": 460.19,
+    "campaigns": [
+      {
+        "campaign_id": "120250227733510305",
+        "name": "Post: \"Dent-par presente en caaguazu📍🇵🇾🦷 \"",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-08-14T16:22:34-0300",
+        "updated_time": "2026-08-14T16:22:54-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 17.76,
+        "impressions_30d": 32961,
+        "clicks_30d": 1243,
+        "ctr_30d_pct": 3.77,
+        "reach_30d": 24735,
+        "frequency_30d": 1.332565,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120250225398200305",
+        "name": "Instagram post: Las Agujas Dentales Icon Care son...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-08-14T14:09:14-0300",
+        "updated_time": "2026-08-14T14:09:33-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 18.08,
+        "impressions_30d": 26916,
+        "clicks_30d": 435,
+        "ctr_30d_pct": 1.62,
+        "reach_30d": 19317,
+        "frequency_30d": 1.393384,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249728037170305",
+        "name": "Ongoing send message promotion Dent-Par / Dentopar Artículos Odontológicos",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "MESSAGES",
+        "created_time": "2026-07-29T14:37:32-0300",
+        "updated_time": "2026-07-29T14:37:32-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 112.48,
+        "impressions_30d": 73560,
+        "clicks_30d": 1195,
+        "ctr_30d_pct": 1.62,
+        "reach_30d": 18407,
+        "frequency_30d": 3.996306,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249564965780305",
+        "name": "Ongoing send message promotion Dent-Par / Dentopar Artículos Odontológicos",
+        "status": "PAUSED",
+        "effective_status": "PAUSED",
+        "objective": "MESSAGES",
+        "created_time": "2026-07-22T16:08:55-0300",
+        "updated_time": "2026-07-22T18:12:56-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 0.36,
+        "impressions_30d": 266,
+        "clicks_30d": 8,
+        "ctr_30d_pct": 3.01,
+        "reach_30d": 226,
+        "frequency_30d": 1.176991,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249989592310305",
+        "name": "Instagram post: #TBT a octubre de 2025: el...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-08-05T16:16:09-0300",
+        "updated_time": "2026-08-05T16:16:30-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 43.84,
+        "impressions_30d": 26532,
+        "clicks_30d": 594,
+        "ctr_30d_pct": 2.24,
+        "reach_30d": 14397,
+        "frequency_30d": 1.842884,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249988024630305",
+        "name": "Instagram Post",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-08-05T15:05:04-0300",
+        "updated_time": "2026-08-05T15:05:24-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 43.94,
+        "impressions_30d": 50451,
+        "clicks_30d": 1287,
+        "ctr_30d_pct": 2.55,
+        "reach_30d": 29172,
+        "frequency_30d": 1.729432,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249727611140305",
+        "name": "Instagram post: Arti-Spray de la Bausch es un...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-07-29T14:14:33-0300",
+        "updated_time": "2026-07-29T14:14:53-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 43.94,
+        "impressions_30d": 65997,
+        "clicks_30d": 1089,
+        "ctr_30d_pct": 1.65,
+        "reach_30d": 39984,
+        "frequency_30d": 1.650585,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249727573990305",
+        "name": "Instagram post: El contraste fotográfico H1 de la...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-07-29T14:13:02-0300",
+        "updated_time": "2026-07-29T14:13:23-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 69.94,
+        "impressions_30d": 117270,
+        "clicks_30d": 1804,
+        "ctr_30d_pct": 1.54,
+        "reach_30d": 60015,
+        "frequency_30d": 1.954012,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249611378270305",
+        "name": "Instagram post: El Solare Universal Bond de GC es...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-07-24T14:06:09-0300",
+        "updated_time": "2026-07-24T14:06:29-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 83.93,
+        "impressions_30d": 118793,
+        "clicks_30d": 2193,
+        "ctr_30d_pct": 1.85,
+        "reach_30d": 59345,
+        "frequency_30d": 2.001736,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249474687210305",
+        "name": "Instagram post: Las Agujas Dentales Icon Care son...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-07-18T11:56:18-0300",
+        "updated_time": "2026-07-18T11:56:39-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": 25.92,
+        "impressions_30d": 40945,
+        "clicks_30d": 588,
+        "ctr_30d_pct": 1.44,
+        "reach_30d": 24554,
+        "frequency_30d": 1.667549,
+        "conversions_reported": "Not available"
+      },
+      {
+        "campaign_id": "120249237094200305",
+        "name": "Instagram post: Los conos de gutapercha de...",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "LINK_CLICKS",
+        "created_time": "2026-07-09T14:08:34-0300",
+        "updated_time": "2026-07-09T14:08:56-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": null,
+        "impressions_30d": null,
+        "clicks_30d": null,
+        "ctr_30d_pct": null,
+        "reach_30d": null,
+        "frequency_30d": null,
+        "conversions_reported": null
+      },
+      {
+        "campaign_id": "120248881644090305",
+        "name": "Instagram Post",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "REACH",
+        "created_time": "2026-06-29T12:38:14-0300",
+        "updated_time": "2026-06-29T12:38:52-0300",
+        "bid_strategy": "Highest volume",
+        "spend_30d_usd": null,
+        "impressions_30d": null,
+        "clicks_30d": null,
+        "ctr_30d_pct": null,
+        "reach_30d": null,
+        "frequency_30d": null,
+        "conversions_reported": null
+      },
+      {
+        "campaign_id": "120246861689340305",
+        "name": "Tailored messages campaign 5/29/2026 Campaign",
+        "status": "ACTIVE",
+        "effective_status": "ACTIVE",
+        "objective": "OUTCOME_ENGAGEMENT",
+        "created_time": "2026-05-29T17:12:26-0300",
+        "updated_time": "2026-05-29T17:12:48-0300",
+        "bid_strategy": null,
+        "spend_30d_usd": null,
+        "impressions_30d": null,
+        "clicks_30d": null,
+        "ctr_30d_pct": null,
+        "reach_30d": null,
+        "frequency_30d": null,
+        "conversions_reported": null
+      }
+    ],
+    "creatives": [
+      {
+        "total_discovered_first_page": 30,
+        "pagination": "additional pages exist beyond the first 30 (next_cursor returned); not fully enumerated this run",
+        "pattern_observed": "Every creative sampled is an auto-imported 'boosted post' asset (Facebook Page post or Instagram post promoted directly), not a purpose-built ad creative authored in Ads Manager",
+        "sample": [
+          {
+            "id": "1455119813080265",
+            "name": "Dent-par presente en caaguazu (boosted Page post)"
+          },
+          {
+            "id": "941788792292645",
+            "name": "Dent-Par / Dentopar (@dentparpy) Instagram post"
+          },
+          {
+            "id": "2752599508445039",
+            "name": "#TBT resina nanohibrida Elora FGM (boosted Instagram post)"
+          }
+        ]
+      }
+    ],
+    "conversions": [],
+    "budgets": [
+      {
+        "campaign_id": "120250227733510305",
+        "type": "daily",
+        "amount": 5.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120250225398200305",
+        "type": "daily",
+        "amount": 5.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249728037170305",
+        "type": "daily",
+        "amount": 6.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249564965780305",
+        "type": "daily",
+        "amount": 4.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249989592310305",
+        "type": "daily",
+        "amount": 4.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249988024630305",
+        "type": "daily",
+        "amount": 4.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249727611140305",
+        "type": "daily",
+        "amount": 4.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249727573990305",
+        "type": "daily",
+        "amount": 5.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249611378270305",
+        "type": "daily",
+        "amount": 6.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249474687210305",
+        "type": "daily",
+        "amount": 4.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120249237094200305",
+        "type": "daily",
+        "amount": 2.0,
+        "currency": "USD"
+      },
+      {
+        "campaign_id": "120248881644090305",
+        "type": "lifetime",
+        "amount": 20.0,
+        "currency": "USD"
+      }
+    ],
+    "measurement": {
+      "datasets_pixels_found": 0,
+      "custom_conversions_found": 0,
+      "custom_audiences": [
+        {
+          "id": "120246861934640305",
+          "name": "Lookalike (PY, 1%) - DPC Insta Audience",
+          "subtype": "LOOKALIKE",
+          "delivery_status": "INACTIVE",
+          "source": "IG engagement"
+        },
+        {
+          "id": "120246861727390305",
+          "name": "Lookalike (PY, 1%) - DPC Insta Audience",
+          "subtype": "LOOKALIKE",
+          "delivery_status": "ACTIVE",
+          "size_lower": 41400,
+          "size_upper": 48700,
+          "source": "IG engagement"
+        },
+        {
+          "id": "120246861721910305",
+          "name": "DPC Insta Audience",
+          "subtype": "PLATFORM",
+          "delivery_status": "ACTIVE",
+          "size_lower": 10900,
+          "size_upper": 12800,
+          "source": "IG engagement"
+        }
+      ],
+      "pages_linked": [
+        {
+          "page_id": "405486236161569",
+          "page_name": "Dent-Par / Dentopar Artículos Odontológicos",
+          "leadgen_tos_accepted": false
+        }
+      ],
+      "delivery_blocking_errors": []
+    }
+  },
+  "control_definitions": [
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M01",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [
+        "meta-conversions-api-official"
+      ],
+      "maturity": "source-grounded",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M02",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [
+        "meta-conversions-api-official"
+      ],
+      "maturity": "source-grounded",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M18",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M24",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M11",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M-ST2",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M25",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M21",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M19",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M-ST1",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    }
+  ],
+  "findings": [
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M01",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "ads_get_datasets returned zero datasets/pixels for ad account 982599844175451.",
+      "diagnosis": "No Meta Pixel (or Conversions API dataset) exists on this account. There is no way to capture website events (purchases, add-to-cart, page views) from Meta traffic.",
+      "recommendation": "Create a Meta Pixel via Events Manager and install it (or a server-side Conversions API integration) on the e-commerce website before running any conversion-oriented campaign.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M02",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "No dataset exists (see M01), and ads_get_customconversions returned zero custom conversions.",
+      "diagnosis": "Conversions API is not applicable/active because there is no underlying dataset to send server events to.",
+      "recommendation": "Once a Pixel/dataset is created, pair it with a Conversions API (server-side) integration for deduplicated, more resilient event delivery — install order is Pixel/dataset first, then CAPI, then custom conversions.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M18",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "All 13 campaigns use objective LINK_CLICKS (9), MESSAGES (2), REACH (1), or OUTCOME_ENGAGEMENT (1). None use CONVERSIONS/OUTCOME_SALES, STORE_VISITS, or LEAD_GENERATION.",
+      "diagnosis": "The account's stated goals include website purchases and visits to two physical stores, but no campaign objective is configured to optimize delivery toward either outcome. Meta can only optimize for what an objective tells it to optimize for — engagement and message-clicks are being bought, not sales or store traffic.",
+      "recommendation": "Decide, per goal, which objective actually serves it: OUTCOME_SALES/CONVERSIONS for website purchases (requires M01/M02 fixed first), STORE_VISITS or Store Locations setup for the two physical locations, and keep MESSAGES only if WhatsApp/Messenger contact is a deliberate choice (see M18 note on click-to-WhatsApp vs. generic Messenger, flagged separately below).",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M24",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "Zero custom conversions; all 3 custom audiences are sourced from Instagram engagement, none from website visitors, purchasers, or a customer list.",
+      "diagnosis": "The account has no first-party signal feeding Meta at all — no pixel, no CAPI, no customer list, no website custom audience. Every audience and every future lookalike is built on IG engagement only, which is a weak proxy for purchase intent.",
+      "recommendation": "After Pixel/CAPI setup (M01/M02), build a website-visitor and a purchaser custom audience, and consider uploading a hashed customer list from POS/e-commerce records for a purchase-based lookalike.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M11",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "13 separate 'campaigns' exist, each a single boosted post with its own $2-6/day daily budget (or a small lifetime budget), created directly from the Facebook/Instagram 'Boost' flow rather than Ads Manager.",
+      "diagnosis": "Budget and learning data are fragmented across many small, single-post campaigns instead of being consolidated into a smaller number of structured campaigns with multiple ads. This caps how much signal any one campaign can accumulate and makes account-level reporting harder to reason about.",
+      "recommendation": "Consolidate future activity into a small number of Ads-Manager-built campaigns per objective (e.g. one engagement campaign, one conversions campaign once tracking exists), each with multiple ads/creatives rotating inside, instead of one campaign per boosted post.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M-ST2",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "3 of 13 active-status campaigns (120249237094200305, 120248881644090305, 120246861689340305) returned no spend/impressions/reach for the last 30 days despite effective_status ACTIVE.",
+      "diagnosis": "These campaigns are configured as active but are not delivering — likely a finished lifetime budget, an inactive linked asset, or a stalled boosted post. Budget shown as allocated is not actually being spent.",
+      "recommendation": "Review these 3 campaigns directly in Ads Manager: confirm whether their budget is exhausted, the linked post/creative is still valid, and either resume real delivery or archive them so reporting reflects only what is actually running.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M25",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "All 30 sampled creatives (more exist via pagination) are auto-imported 'boosted post' assets named after the underlying Facebook/Instagram post; none are purpose-built ad creatives with distinct static, carousel, or collection formats authored for advertising.",
+      "diagnosis": "Creative format diversity is effectively zero — every ad is a single-image or single-video organic post repurposed as an ad, with no dedicated headlines, CTAs, or format variation built for paid media.",
+      "recommendation": "Once objectives are aligned (M18) and tracking exists (M01), build dedicated ad creative in Ads Manager — carousel/collection for product ranges, distinct CTAs per objective — rather than exclusively boosting organic posts.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M21",
+      "status": "fail",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "medium",
+      "source_classification": "evidence_based",
+      "observation": "The one active Lookalike audience ('Lookalike (PY, 1%) - DPC Insta Audience', ~41-49K people) is sourced from an Instagram-engagement custom audience, not from purchasers or website visitors.",
+      "diagnosis": "Lookalike quality is bounded by its source: an engagement-based seed audience produces a lookalike optimized for 'people who engage with content like this,' not 'people who buy dental products like this.'",
+      "recommendation": "Rebuild the lookalike from a purchaser or high-value-customer seed once first-party purchase data exists (post M01/M02/M24).",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M19",
+      "status": "unknown",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "low",
+      "source_classification": "evidence_based",
+      "observation": "Two audiences share the identical name 'Lookalike (PY, 1%) - DPC Insta Audience' — one ACTIVE (~41-49K), one INACTIVE (~1,000, likely a stale/test remnant).",
+      "diagnosis": "Cannot confirm actual targeting overlap between active campaigns without pulling ad-set-level targeting for every campaign, which this pass did not do.",
+      "recommendation": "If ads_get_ad_entities is re-run at the adset level with targeting fields, check whether any two active ad sets target overlapping audiences and would benefit from consolidation or exclusion.",
+      "score_contribution": null
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "M-ST1",
+      "status": "unknown",
+      "evidence": [
+        {
+          "type": "api_read",
+          "tool": "Meta Ads MCP",
+          "ref": "account:982599844175451 window:2026-07-19..2026-08-18"
+        }
+      ],
+      "confidence": "none",
+      "source_classification": "evidence_based",
+      "observation": "Total measured spend over the last 30 days is $460.19 USD across 10 delivering campaigns; no CPA/ROAS can be computed because no conversion is being tracked (M01/M02).",
+      "diagnosis": "Budget adequacy cannot be judged against a cost-per-outcome target when there is no tracked outcome to divide spend by.",
+      "recommendation": "Re-assess budget adequacy once website conversion tracking exists and a real CPA/ROAS baseline can be established.",
+      "score_contribution": null
+    }
+  ],
+  "scoring": {
+    "health_score": null,
+    "evidence_coverage": 0,
+    "status": "insufficient_evidence",
+    "categories": [
+      {
+        "note": "meta-health-v1 profile disabled repository-wide (no approved control-severity/weight decision set). Findings below are informational/watchlist per the installed control registry (catalog_version 2.0, all 412 controls at scoring_behavior=watchlist, stability=experimental) and do not roll into a health score or graded coverage percentage."
+      }
+    ]
+  }
+}

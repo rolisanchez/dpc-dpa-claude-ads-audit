@@ -1,0 +1,70 @@
+{
+  "run_id": "audit-meta-20260818-140000",
+  "platform": "meta",
+  "generated_at": "2026-08-18T14:00:00Z",
+  "actions": [
+    {
+      "priority": 1,
+      "control_ids": [
+        "M01",
+        "M02"
+      ],
+      "action": "Install a Meta Pixel (and Conversions API) on the e-commerce website.",
+      "owner": "operator / web developer",
+      "effort": "medium",
+      "timing": "before any conversions-objective campaign is built",
+      "confidence": "high",
+      "success_measure": "Events Manager shows the Pixel receiving PageView and Purchase events with EMQ score visible within 7 days of install"
+    },
+    {
+      "priority": 2,
+      "control_ids": [
+        "M18"
+      ],
+      "action": "Re-plan campaign objectives against the 4 real goals (website purchases, IG visits/follows, 2 store visits, WhatsApp contact) instead of defaulting to boosted-post engagement/link-click.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "next campaign planning cycle, after M01 lands for the sales objective",
+      "confidence": "high",
+      "success_measure": "At least one active campaign per stated goal uses the objective built for that goal (Sales/Conversions, Store Traffic, Messages-to-WhatsApp confirmed, or Engagement for IG growth)"
+    },
+    {
+      "priority": 3,
+      "control_ids": [
+        "M-ST2"
+      ],
+      "action": "Review the 3 non-delivering active campaigns and either fix or archive them.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "this week",
+      "confidence": "high",
+      "success_measure": "0 active campaigns with $0 30-day spend, or each has a documented reason (e.g. scheduled future start)"
+    },
+    {
+      "priority": 4,
+      "control_ids": [
+        "M11",
+        "M25"
+      ],
+      "action": "Consolidate boosted-post campaigns into structured Ads Manager campaigns with purpose-built creative once objectives are fixed.",
+      "owner": "operator / media buyer",
+      "effort": "medium",
+      "timing": "next 2-4 weeks",
+      "confidence": "medium",
+      "success_measure": "Fewer, larger campaigns with 2+ ads each replace the current 1-campaign-per-post pattern"
+    },
+    {
+      "priority": 5,
+      "control_ids": [
+        "M24",
+        "M21"
+      ],
+      "action": "Build a website/purchaser custom audience and rebuild the Lookalike from it once first-party data exists.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "after M01/M02",
+      "confidence": "medium",
+      "success_measure": "A purchaser-sourced Lookalike audience exists and is used in at least one active ad set"
+    }
+  ]
+}

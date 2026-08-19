@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "audit-meta-20260818-140000",
+  "started_at": "2026-08-18T14:00:00Z",
+  "scopes": [
+    "meta"
+  ],
+  "adapters": [
+    {
+      "platform": "meta",
+      "mode": "live_read"
+    }
+  ],
+  "sources": [
+    "meta-ads-mcp:ads_get_ad_accounts",
+    "meta-ads-mcp:ads_get_ad_entities",
+    "meta-ads-mcp:ads_get_datasets",
+    "meta-ads-mcp:ads_get_customconversions",
+    "meta-ads-mcp:ads_get_ad_account_pages",
+    "meta-ads-mcp:ads_get_ad_account_custom_audiences",
+    "meta-ads-mcp:ads_get_creatives",
+    "meta-ads-mcp:ads_get_errors",
+    "control-registry:control-plane/manifests/control-registry.json@2.0"
+  ],
+  "privacy_class": "confidential",
+  "data_lifecycle": {
+    "schema_version": "1.0.0",
+    "lifecycle_id": "dlc-20260817-190453",
+    "classification": "confidential",
+    "retention": {
+      "minimum_seconds": 7776000,
+      "mode": "operator-defined",
+      "delete_after": "2026-11-15T19:04:53Z",
+      "purpose": "Retain setup profile and audit run artifacts only as long as needed to complete this engagement and support a follow-up re-audit comparison.",
+      "exception_reason": null
+    },
+    "encryption": {
+      "at_rest": "verified",
+      "in_transit": "verified",
+      "evidence_refs": [
+        "local:fdesetup status = 'FileVault is On' (checked 2026-08-17, local disk storage)",
+        "platform-docs:Meta Graph API and Google Ads API require TLS for all requests"
+      ]
+    },
+    "access": {
+      "owner": "roli.s91+claude@gmail.com",
+      "authorized_roles": [
+        "account_owner"
+      ],
+      "access_log_locator": null
+    },
+    "deletion": {
+      "status": "scheduled",
+      "method": "Delete setup profile and run artifacts under claude-ads/ on local disk after the retention period or on operator request",
+      "verification_required": true,
+      "verification_artifact_locator": null
+    },
+    "incident": {
+      "owner": "roli.s91+claude@gmail.com",
+      "reporting_channel": "roli.s91+claude@gmail.com",
+      "status": "not-triggered",
+      "record_locator": null
+    }
+  },
+  "worker_status": {
+    "audit-meta": "completed",
+    "audit-google": "skipped"
+  },
+  "completeness": "partial",
+  "notes": [
+    "Scope: Meta Ads only, per operator request. Google Ads excluded (no connected data source) and will be a separate manual-evidence run.",
+    "meta-health-v1 scoring profile is disabled repository-wide: 'No approved source-grounded control-severity decision set exists; enabling health would invent severity or category weights.' Confirmed via `claude_ads_core status`. This run therefore reports findings and recommendations without a numeric health score.",
+    "Not queried this pass (would need follow-up calls): ad-set-level targeting/overlap detail, commerce catalog existence, UTM parameter presence on creative links, attribution-setting configuration, historical performance trend beyond the 30-day window, IG account linkage (tool temporarily unavailable for this account: 'gradually being rolled out')."
+  ]
+}
