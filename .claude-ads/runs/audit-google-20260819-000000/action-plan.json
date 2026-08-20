@@ -1,0 +1,69 @@
+{
+  "run_id": "audit-google-20260819-000000",
+  "actions": [
+    {
+      "priority": 1,
+      "control_ids": [
+        "G04",
+        "G19",
+        "G14",
+        "G20",
+        "G26"
+      ],
+      "action": "Get full account exports: Campaigns report (all campaigns), Search Terms report, Keywords report with match type, Ads report, negative-keyword lists, and Quality Score columns — this run only covers one campaign at keyword level.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "before next audit pass",
+      "confidence": "high",
+      "success_measure": "Full-account exports available covering structure, search terms, ads, and QS."
+    },
+    {
+      "priority": 2,
+      "control_ids": [
+        "G47"
+      ],
+      "action": "Confirm which conversion action(s) make up the reported 'Conversions' total and whether the ~20% conversion rate reflects a single macro action or stacked actions.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "this week",
+      "confidence": "medium",
+      "success_measure": "Per-action conversion breakdown documented; conversion rate explained."
+    },
+    {
+      "priority": 3,
+      "control_ids": [
+        "G-KW1"
+      ],
+      "action": "Review and clean up the 23 zero-impression keywords (39% of the keyword list) — fix or remove.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "this week",
+      "confidence": "high",
+      "success_measure": "Zero-impression keyword count reduced or explained (e.g., intentionally paused)."
+    },
+    {
+      "priority": 4,
+      "control_ids": [
+        "G-WS1"
+      ],
+      "action": "Monitor the 10 zero-conversion, spend-generating keywords; pause any still at zero conversions after another reporting window.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "next 30 days",
+      "confidence": "high",
+      "success_measure": "Zero-conversion spend share stays low or these keywords are paused."
+    },
+    {
+      "priority": 5,
+      "control_ids": [
+        "G16"
+      ],
+      "action": "Investigate and likely remove the 'andres h arce' keyword.",
+      "owner": "operator",
+      "effort": "low",
+      "timing": "this week",
+      "confidence": "medium",
+      "success_measure": "Keyword removed or its business relevance documented."
+    }
+  ]
+}

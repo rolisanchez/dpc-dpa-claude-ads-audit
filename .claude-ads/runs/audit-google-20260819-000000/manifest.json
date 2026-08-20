@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "audit-google-20260819-000000",
+  "started_at": "2026-08-19T00:00:00Z",
+  "scopes": [
+    "google"
+  ],
+  "adapters": [
+    {
+      "platform": "google",
+      "mode": "export"
+    }
+  ],
+  "sources": [
+    "data/GoogleAds_20260715-20260818.csv (manual export)",
+    "control-registry.json (urn:ai-marketing-hub:claude-ads:schema:core:v1:control-definition.schema.json)"
+  ],
+  "privacy_class": "confidential",
+  "data_lifecycle": {
+    "schema_version": "1.0.0",
+    "lifecycle_id": "dlc-20260817-190453",
+    "classification": "confidential",
+    "retention": {
+      "minimum_seconds": 7776000,
+      "mode": "operator-defined",
+      "delete_after": "2026-11-15T19:04:53Z",
+      "purpose": "Retain setup profile and audit run artifacts only as long as needed to complete this engagement and support a follow-up re-audit comparison.",
+      "exception_reason": null
+    },
+    "encryption": {
+      "at_rest": "verified",
+      "in_transit": "verified",
+      "evidence_refs": [
+        "local:fdesetup status = 'FileVault is On' (checked 2026-08-17, local disk storage)",
+        "platform-docs:Meta Graph API and Google Ads API require TLS for all requests"
+      ]
+    },
+    "access": {
+      "owner": "roli.s91+claude@gmail.com",
+      "authorized_roles": [
+        "account_owner"
+      ],
+      "access_log_locator": null
+    },
+    "deletion": {
+      "status": "scheduled",
+      "method": "Delete setup profile and run artifacts under claude-ads/ on local disk after the retention period or on operator request",
+      "verification_required": true,
+      "verification_artifact_locator": null
+    },
+    "incident": {
+      "owner": "roli.s91+claude@gmail.com",
+      "reporting_channel": "roli.s91+claude@gmail.com",
+      "status": "not-triggered",
+      "record_locator": null
+    }
+  },
+  "worker_status": {
+    "audit-google": "completed",
+    "audit-meta": "skipped"
+  },
+  "completeness": "partial",
+  "notes": [
+    "Google-only scope. Meta was already audited separately in run audit-meta-20260818-140000.",
+    "No Google Ads MCP/API access is available in this environment. This run is built entirely from one manually exported CSV (data/GoogleAds_20260715-20260818.csv), which is gitignored and never committed raw.",
+    "The export is an added-Keywords performance report for a single campaign ('DENTPAR') only. It does NOT include: other campaigns (Shopping/PMax/Display/Demand Gen or additional Search campaigns), ad groups, ads/creative, match types, Quality Score, negative keywords, account settings, conversion-action definitions, the raw Search Terms (query-level) report, budgets, or bidding strategy.",
+    "google-health-v1 scoring profile is disabled repo-wide: 'No approved source-grounded control-severity decision set exists; enabling health would invent severity or category weights.' No numeric health score is computed for this run, matching the Meta run.",
+    "Currency confirmed USD from the export, correcting the earlier PYG assumption recorded during setup."
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "schema_version": "1.0.0",
+  "run_manifest": {
+    "schema_version": "1.0.0",
+    "run_id": "audit-google-20260819-000000",
+    "started_at": "2026-08-19T00:00:00Z",
+    "scopes": [
+      "google"
+    ],
+    "adapters": [
+      {
+        "platform": "google",
+        "mode": "export"
+      }
+    ],
+    "sources": [
+      "data/GoogleAds_20260715-20260818.csv (manual export)",
+      "control-registry.json (urn:ai-marketing-hub:claude-ads:schema:core:v1:control-definition.schema.json)"
+    ],
+    "privacy_class": "confidential",
+    "data_lifecycle": {
+      "schema_version": "1.0.0",
+      "lifecycle_id": "dlc-20260817-190453",
+      "classification": "confidential",
+      "retention": {
+        "minimum_seconds": 7776000,
+        "mode": "operator-defined",
+        "delete_after": "2026-11-15T19:04:53Z",
+        "purpose": "Retain setup profile and audit run artifacts only as long as needed to complete this engagement and support a follow-up re-audit comparison.",
+        "exception_reason": null
+      },
+      "encryption": {
+        "at_rest": "verified",
+        "in_transit": "verified",
+        "evidence_refs": [
+          "local:fdesetup status = 'FileVault is On' (checked 2026-08-17, local disk storage)",
+          "platform-docs:Meta Graph API and Google Ads API require TLS for all requests"
+        ]
+      },
+      "access": {
+        "owner": "roli.s91+claude@gmail.com",
+        "authorized_roles": [
+          "account_owner"
+        ],
+        "access_log_locator": null
+      },
+      "deletion": {
+        "status": "scheduled",
+        "method": "Delete setup profile and run artifacts under claude-ads/ on local disk after the retention period or on operator request",
+        "verification_required": true,
+        "verification_artifact_locator": null
+      },
+      "incident": {
+        "owner": "roli.s91+claude@gmail.com",
+        "reporting_channel": "roli.s91+claude@gmail.com",
+        "status": "not-triggered",
+        "record_locator": null
+      }
+    },
+    "worker_status": {
+      "audit-google": "completed",
+      "audit-meta": "skipped"
+    },
+    "completeness": "partial",
+    "notes": [
+      "Google-only scope. Meta was already audited separately in run audit-meta-20260818-140000.",
+      "No Google Ads MCP/API access is available in this environment. This run is built entirely from one manually exported CSV (data/GoogleAds_20260715-20260818.csv), which is gitignored and never committed raw.",
+      "The export is an added-Keywords performance report for a single campaign ('DENTPAR') only. It does NOT include: other campaigns (Shopping/PMax/Display/Demand Gen or additional Search campaigns), ad groups, ads/creative, match types, Quality Score, negative keywords, account settings, conversion-action definitions, the raw Search Terms (query-level) report, budgets, or bidding strategy.",
+      "google-health-v1 scoring profile is disabled repo-wide: 'No approved source-grounded control-severity decision set exists; enabling health would invent severity or category weights.' No numeric health score is computed for this run, matching the Meta run.",
+      "Currency confirmed USD from the export, correcting the earlier PYG assumption recorded during setup."
+    ]
+  },
+  "account_snapshot": {
+    "schema_version": "1.0.0",
+    "account": {
+      "platform": "google",
+      "account_id": "984-571-4891",
+      "name": "DENTPAR (from export; account-level name not confirmed)"
+    },
+    "window": {
+      "start": "2026-07-15",
+      "end": "2026-08-18"
+    },
+    "currency": "USD",
+    "spend": 93.54,
+    "campaigns": [
+      {
+        "campaign_name": "DENTPAR",
+        "clicks_window": 641,
+        "impressions_window": 4194,
+        "ctr_window_pct": 15.28,
+        "spend_window_usd": 93.54,
+        "conversions_window": 131.0,
+        "cost_per_conversion_usd": 0.71,
+        "conversion_rate_window_pct": 20.44,
+        "note": "Only campaign visible in the provided export; account may contain additional campaigns not captured here."
+      }
+    ],
+    "creatives": [],
+    "conversions": [
+      {
+        "note": "Aggregate 'Conversions' column only; per-action breakdown (which conversion action(s), macro vs micro) not available from this export.",
+        "total_conversions_window": 131.0
+      }
+    ],
+    "budgets": [],
+    "measurement": {
+      "keyword_level_rows": 59,
+      "zero_impression_keywords": 23,
+      "zero_conversion_keywords_with_spend": 10,
+      "zero_conversion_spend_usd": 2.93
+    },
+    "keywords": [
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos dentales",
+        "clicks": 338,
+        "impressions": 2685,
+        "currency": "USD",
+        "cost": 59.16,
+        "conversions": 87.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillon dental",
+        "clicks": 65,
+        "impressions": 312,
+        "currency": "USD",
+        "cost": 8.79,
+        "conversions": 12.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dentpar",
+        "clicks": 48,
+        "impressions": 110,
+        "currency": "USD",
+        "cost": 1.06,
+        "conversions": 7.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "cera para ortodoncia",
+        "clicks": 40,
+        "impressions": 176,
+        "currency": "USD",
+        "cost": 5.99,
+        "conversions": 11.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dental guarani",
+        "clicks": 33,
+        "impressions": 231,
+        "currency": "USD",
+        "cost": 6.14,
+        "conversions": 2.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dent par",
+        "clicks": 31,
+        "impressions": 51,
+        "currency": "USD",
+        "cost": 1.24,
+        "conversions": 4.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos odontologicos",
+        "clicks": 27,
+        "impressions": 95,
+        "currency": "USD",
+        "cost": 3.38,
+        "conversions": 3.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dental paraguay",
+        "clicks": 20,
+        "impressions": 225,
+        "currency": "USD",
+        "cost": 2.95,
+        "conversions": 2.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dental paraguai",
+        "clicks": 11,
+        "impressions": 69,
+        "currency": "USD",
+        "cost": 1.15,
+        "conversions": 2.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "materiales dentales",
+        "clicks": 6,
+        "impressions": 31,
+        "currency": "USD",
+        "cost": 0.89,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de productos dentales",
+        "clicks": 5,
+        "impressions": 16,
+        "currency": "USD",
+        "cost": 0.71,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "innovaciones dentales",
+        "clicks": 4,
+        "impressions": 34,
+        "currency": "USD",
+        "cost": 0.75,
+        "conversions": 1.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillon odontologico",
+        "clicks": 3,
+        "impressions": 11,
+        "currency": "USD",
+        "cost": 0.37,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "casa dental ciudad del este",
+        "clicks": 3,
+        "impressions": 11,
+        "currency": "USD",
+        "cost": 0.15,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "articulos odontologicos",
+        "clicks": 2,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.08,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "woodpecker",
+        "clicks": 1,
+        "impressions": 42,
+        "currency": "USD",
+        "cost": 0.03,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "materiales odontologicos",
+        "clicks": 1,
+        "impressions": 5,
+        "currency": "USD",
+        "cost": 0.06,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "turbina dental",
+        "clicks": 1,
+        "impressions": 10,
+        "currency": "USD",
+        "cost": 0.05,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "irrigador dental",
+        "clicks": 1,
+        "impressions": 8,
+        "currency": "USD",
+        "cost": 0.05,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "andres h arce",
+        "clicks": 1,
+        "impressions": 23,
+        "currency": "USD",
+        "cost": 0.54,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "instrumental odontologico",
+        "clicks": 0,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "instrumentos odontologicos",
+        "clicks": 0,
+        "impressions": 3,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "materiales de odontologia",
+        "clicks": 0,
+        "impressions": 2,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de productos odontologicos",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "materiales para odontologia",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillon de odontologia",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos de odontologia",
+        "clicks": 0,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de insumos odontologicos",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "silla de dentista",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "woodpecker dental",
+        "clicks": 0,
+        "impressions": 2,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "silla odontologica",
+        "clicks": 0,
+        "impressions": 2,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "unidad dental",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "equipo odontologico",
+        "clicks": 0,
+        "impressions": 4,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de materiales dentales",
+        "clicks": 0,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "productos dentales",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos para dentistas",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillón odontológico",
+        "clicks": 0,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillon dental precio",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de anestesia dental",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "silla de dentista precio",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "silla de odontologia",
+        "clicks": 0,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "alginato dental",
+        "clicks": 0,
+        "impressions": 2,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillon de odontologia precio",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "fresas dentales",
+        "clicks": 0,
+        "impressions": 1,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "autoclave dental",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "equipos odontológicos",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "brackets autoligado",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "silla de odontologia precio",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dental foz",
+        "clicks": 0,
+        "impressions": 4,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "turbina micromotor y contrangulo",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos dentistas",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "sillón dental precio",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos de ortodoncia",
+        "clicks": 0,
+        "impressions": 14,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "productos de odontología",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "dental cataratas",
+        "clicks": 0,
+        "impressions": 6,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de insumos odontológicos",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "insumos odontologicos web",
+        "clicks": 0,
+        "impressions": 3,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "venta de materiales odontológicos",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      },
+      {
+        "campaign": "DENTPAR",
+        "keyword": "turbina pieza de mano nsk",
+        "clicks": 0,
+        "impressions": 0,
+        "currency": "USD",
+        "cost": 0.0,
+        "conversions": 0.0
+      }
+    ]
+  },
+  "control_definitions": [
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G-KW1",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G16",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G-WS1",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G42",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [
+        "google-ads-conversion-goals-official"
+      ],
+      "maturity": "source-grounded",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G47",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G04",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G19",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G14",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G20",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G26",
+      "category": "unclassified",
+      "severity": "informational",
+      "required_inputs": [
+        "applicability_context",
+        "current_account_evidence",
+        "current_source_support"
+      ],
+      "source_ids": [],
+      "maturity": "inventory-baselined",
+      "geographies": [
+        "account-configured"
+      ],
+      "scoring_behavior": "watchlist",
+      "stability": "experimental"
+    }
+  ],
+  "findings": [
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G-KW1",
+      "status": "fail",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "23 of 59 keywords (39%) in campaign 'DENTPAR' recorded zero impressions over the 2026-07-15..2026-08-18 window.",
+      "diagnosis": "Keywords with no impressions at all are either paused, bidding too low to enter the auction, suppressed by a poor Quality Score, or targeting near-zero real search volume in this market. Each one adds account complexity without contributing any delivery.",
+      "recommendation": "Review the zero-impression keywords in Google Ads (status, bid, Quality Score if available) and either fix what's suppressing them or remove them to keep the keyword list lean."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G16",
+      "status": "fail",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "medium",
+      "source_classification": "evidence_based",
+      "observation": "The added keyword 'andres h arce' (23 impressions, 1 click, $0.54 spend, 0 conversions) reads as a personal name with no apparent connection to dental/oral-care products or the business name.",
+      "diagnosis": "An added keyword unrelated to the business's product category is a likely candidate for accidental addition, a stale test keyword, or a mismatched auto-applied recommendation, none of which serve the account's stated goals.",
+      "recommendation": "Confirm the intent behind 'andres h arce' (e.g., a competitor, local personality, or past promotion) and remove it if it has no defensible connection to the business; low spend impact today, but worth cleaning up."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G-WS1",
+      "status": "fail",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "high",
+      "source_classification": "evidence_based",
+      "observation": "10 of 59 keywords generated spend with zero recorded conversions, totaling $2.93 USD (3.1% of the campaign's $93.54 total spend in this window).",
+      "diagnosis": "Dollar impact is currently small, but zero-conversion keywords with recurring spend are the standard early-warning signal for keywords that should be paused, rebid, or moved to a different match type before they scale into meaningful waste.",
+      "recommendation": "Track these 10 keywords (led by 'materiales dentales' at $0.89 and 'venta de productos dentales' at $0.71) over the next reporting window; pause any that keep accumulating spend with zero conversions."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G42",
+      "status": "pass",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "medium",
+      "source_classification": "evidence_based",
+      "observation": "The export shows 131 conversions recorded across 641 clicks in the window, confirming at least one conversion action is configured and actively reporting data for this campaign.",
+      "diagnosis": "Unlike the Meta account (which has no Pixel/CAPI at all), Google Ads conversion tracking is at least partially live. This is a meaningfully better starting position, though the specific action(s) being counted are not visible from this export.",
+      "recommendation": "Confirm which conversion action(s) feed this 'Conversions' total (Tools > Conversions) so the next audit pass can separate primary/macro actions (e.g., purchases) from secondary/micro actions."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G47",
+      "status": "unknown",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "low",
+      "source_classification": "evidence_based",
+      "observation": "Overall click-to-conversion rate in this export is 20.4% (131 conversions / 641 clicks), well above typical e-commerce or lead-gen search benchmarks.",
+      "diagnosis": "A conversion rate this high is plausible but also consistent with 'Conversions' summing multiple actions (e.g., a macro purchase action plus a micro action like a click-to-call or page-scroll), or a duplicate-counting issue between accounts/tags. Cannot be resolved without the conversion-action breakdown.",
+      "recommendation": "Pull the per-conversion-action breakdown from Tools > Conversions and confirm the 20%+ rate is genuine (e.g., a legitimate branded/high-intent campaign) rather than an artifact of stacked or duplicated conversion actions."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G04",
+      "status": "unknown",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "none",
+      "source_classification": "evidence_based",
+      "observation": "Only one campaign ('DENTPAR') appears in this export. Whether the Google Ads account contains additional campaigns (Shopping, Performance Max, Display, Demand Gen, or other Search campaigns) cannot be determined from this file alone.",
+      "diagnosis": "Campaign fragmentation, budget allocation across campaigns, and objective coverage (e.g., whether any campaign targets the stated website-purchase or store-visit goals) cannot be assessed without a full campaign list.",
+      "recommendation": "Export or share a full Campaigns report (name, type, status, objective, budget) for the whole account, not just this one campaign, before the next audit pass."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G19",
+      "status": "unknown",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "none",
+      "source_classification": "evidence_based",
+      "observation": "This export is an added-Keywords performance report (one row per configured keyword), not a Search Terms report (actual user queries). Match type is also not included.",
+      "diagnosis": "Without the raw search-terms report and match-type column, close-variant pollution, broad-match drift, and true irrelevant-query spend cannot be evaluated — only the keyword text itself, which is what informed the G16 finding above.",
+      "recommendation": "Export the Search Terms report (Search terms tab, same date range) and the Keywords report with a Match type column, so query-to-keyword matching can be reviewed directly."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G14",
+      "status": "unknown",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "none",
+      "source_classification": "evidence_based",
+      "observation": "No negative-keyword list (campaign-level or account-level/shared) was included in this export.",
+      "diagnosis": "Negative-keyword governance, recency of the last negative-keyword review, and whether account-level negative lists are applied cannot be assessed without this data.",
+      "recommendation": "Export the campaign's negative keywords and any shared/account-level negative-keyword lists (Tools > Shared library > Negative keyword lists)."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G20",
+      "status": "unknown",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "none",
+      "source_classification": "evidence_based",
+      "observation": "Quality Score is not present as a column in this export.",
+      "diagnosis": "Average Quality Score, and specifically which keywords are QS-critical (high spend, low score), cannot be evaluated without this data.",
+      "recommendation": "Add the Quality Score, Expected CTR, Ad relevance, and Landing page experience columns when re-exporting the Keywords report."
+    },
+    {
+      "schema_version": "1.0.0",
+      "control_id": "G26",
+      "status": "unknown",
+      "evidence": [
+        {
+          "ref": "data/GoogleAds_20260715-20260818.csv (manual export, campaign=DENTPAR, keyword-level, 2026-07-15..2026-08-18)",
+          "tool": "manual-csv-export",
+          "type": "file_read"
+        }
+      ],
+      "confidence": "none",
+      "source_classification": "evidence_based",
+      "observation": "No ad-group or ad-level data (Responsive Search Ad count, headlines, descriptions, Ad Strength) was included in this export.",
+      "diagnosis": "Ad copy quality, RSA coverage per ad group, and Ad Strength cannot be assessed from a keyword-only report.",
+      "recommendation": "Export the Ads report (ad group, headlines, descriptions, Ad Strength, status) for the same campaign and date range."
+    }
+  ],
+  "scoring": {
+    "health_score": null,
+    "evidence_coverage": 0,
+    "status": "insufficient_evidence",
+    "categories": [
+      {
+        "category": "Uncategorized",
+        "health_score": null,
+        "evidence_coverage": 0,
+        "note": "google-health-v1 profile disabled repo-wide; no approved control-severity decision set exists."
+      }
+    ]
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "schema_version": "1.0.0",
+  "account": {
+    "platform": "google",
+    "account_id": "984-571-4891",
+    "name": "DENTPAR (from export; account-level name not confirmed)"
+  },
+  "window": {
+    "start": "2026-07-15",
+    "end": "2026-08-18"
+  },
+  "currency": "USD",
+  "spend": 93.54,
+  "campaigns": [
+    {
+      "campaign_name": "DENTPAR",
+      "clicks_window": 641,
+      "impressions_window": 4194,
+      "ctr_window_pct": 15.28,
+      "spend_window_usd": 93.54,
+      "conversions_window": 131.0,
+      "cost_per_conversion_usd": 0.71,
+      "conversion_rate_window_pct": 20.44,
+      "note": "Only campaign visible in the provided export; account may contain additional campaigns not captured here."
+    }
+  ],
+  "creatives": [],
+  "conversions": [
+    {
+      "note": "Aggregate 'Conversions' column only; per-action breakdown (which conversion action(s), macro vs micro) not available from this export.",
+      "total_conversions_window": 131.0
+    }
+  ],
+  "budgets": [],
+  "measurement": {
+    "keyword_level_rows": 59,
+    "zero_impression_keywords": 23,
+    "zero_conversion_keywords_with_spend": 10,
+    "zero_conversion_spend_usd": 2.93
+  },
+  "keywords": [
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos dentales",
+      "clicks": 338,
+      "impressions": 2685,
+      "currency": "USD",
+      "cost": 59.16,
+      "conversions": 87.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillon dental",
+      "clicks": 65,
+      "impressions": 312,
+      "currency": "USD",
+      "cost": 8.79,
+      "conversions": 12.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dentpar",
+      "clicks": 48,
+      "impressions": 110,
+      "currency": "USD",
+      "cost": 1.06,
+      "conversions": 7.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "cera para ortodoncia",
+      "clicks": 40,
+      "impressions": 176,
+      "currency": "USD",
+      "cost": 5.99,
+      "conversions": 11.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dental guarani",
+      "clicks": 33,
+      "impressions": 231,
+      "currency": "USD",
+      "cost": 6.14,
+      "conversions": 2.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dent par",
+      "clicks": 31,
+      "impressions": 51,
+      "currency": "USD",
+      "cost": 1.24,
+      "conversions": 4.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos odontologicos",
+      "clicks": 27,
+      "impressions": 95,
+      "currency": "USD",
+      "cost": 3.38,
+      "conversions": 3.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dental paraguay",
+      "clicks": 20,
+      "impressions": 225,
+      "currency": "USD",
+      "cost": 2.95,
+      "conversions": 2.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dental paraguai",
+      "clicks": 11,
+      "impressions": 69,
+      "currency": "USD",
+      "cost": 1.15,
+      "conversions": 2.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "materiales dentales",
+      "clicks": 6,
+      "impressions": 31,
+      "currency": "USD",
+      "cost": 0.89,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de productos dentales",
+      "clicks": 5,
+      "impressions": 16,
+      "currency": "USD",
+      "cost": 0.71,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "innovaciones dentales",
+      "clicks": 4,
+      "impressions": 34,
+      "currency": "USD",
+      "cost": 0.75,
+      "conversions": 1.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillon odontologico",
+      "clicks": 3,
+      "impressions": 11,
+      "currency": "USD",
+      "cost": 0.37,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "casa dental ciudad del este",
+      "clicks": 3,
+      "impressions": 11,
+      "currency": "USD",
+      "cost": 0.15,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "articulos odontologicos",
+      "clicks": 2,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.08,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "woodpecker",
+      "clicks": 1,
+      "impressions": 42,
+      "currency": "USD",
+      "cost": 0.03,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "materiales odontologicos",
+      "clicks": 1,
+      "impressions": 5,
+      "currency": "USD",
+      "cost": 0.06,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "turbina dental",
+      "clicks": 1,
+      "impressions": 10,
+      "currency": "USD",
+      "cost": 0.05,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "irrigador dental",
+      "clicks": 1,
+      "impressions": 8,
+      "currency": "USD",
+      "cost": 0.05,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "andres h arce",
+      "clicks": 1,
+      "impressions": 23,
+      "currency": "USD",
+      "cost": 0.54,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "instrumental odontologico",
+      "clicks": 0,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "instrumentos odontologicos",
+      "clicks": 0,
+      "impressions": 3,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "materiales de odontologia",
+      "clicks": 0,
+      "impressions": 2,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de productos odontologicos",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "materiales para odontologia",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillon de odontologia",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos de odontologia",
+      "clicks": 0,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de insumos odontologicos",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "silla de dentista",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "woodpecker dental",
+      "clicks": 0,
+      "impressions": 2,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "silla odontologica",
+      "clicks": 0,
+      "impressions": 2,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "unidad dental",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "equipo odontologico",
+      "clicks": 0,
+      "impressions": 4,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de materiales dentales",
+      "clicks": 0,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "productos dentales",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos para dentistas",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillón odontológico",
+      "clicks": 0,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillon dental precio",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de anestesia dental",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "silla de dentista precio",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "silla de odontologia",
+      "clicks": 0,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "alginato dental",
+      "clicks": 0,
+      "impressions": 2,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillon de odontologia precio",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "fresas dentales",
+      "clicks": 0,
+      "impressions": 1,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "autoclave dental",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "equipos odontológicos",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "brackets autoligado",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "silla de odontologia precio",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dental foz",
+      "clicks": 0,
+      "impressions": 4,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "turbina micromotor y contrangulo",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos dentistas",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "sillón dental precio",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos de ortodoncia",
+      "clicks": 0,
+      "impressions": 14,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "productos de odontología",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "dental cataratas",
+      "clicks": 0,
+      "impressions": 6,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de insumos odontológicos",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "insumos odontologicos web",
+      "clicks": 0,
+      "impressions": 3,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "venta de materiales odontológicos",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "campaign": "DENTPAR",
+      "keyword": "turbina pieza de mano nsk",
+      "clicks": 0,
+      "impressions": 0,
+      "currency": "USD",
+      "cost": 0.0,
+      "conversions": 0.0
+    }
+  ]
+}

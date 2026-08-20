@@ -21,6 +21,7 @@
   ],
   "data_sources": [
     {"id": "google-api-1", "kind": "api", "platform": "google", "status": "missing"},
+    {"id": "google-export-1", "kind": "export", "platform": "google", "status": "available"},
     {"id": "meta-api-1", "kind": "api", "platform": "meta", "status": "available"}
   ],
   "privacy_class": "confidential",
@@ -28,9 +29,9 @@
   "approver_ids": ["roli.s91+claude@gmail.com"],
   "assumptions": [
     "Regulated category assumed 'dental/oral care' based on operator description; specific health-claim and prohibited-content policies per platform to be verified during the audit, not assumed.",
-    "Currency for the Google Ads account (984-571-4891) assumed PYG (Paraguayan Guaraní) with monthly combined spend under 15,000,000 Gs, per operator estimate; not yet confirmed against billing data. Correction: the Meta ad account (982599844175451, 'DPCAds') is confirmed billed in USD, not PYG — per-platform currency must be reconciled separately, not summed as one figure.",
+    "Currency for the Google Ads account (984-571-4891) was assumed PYG (Paraguayan Guaraní) per operator estimate. Correction (confirmed 2026-08-19 from a manual Keywords-report export covering 2026-07-15..2026-08-18): the Google Ads account is billed in USD, not PYG, matching Meta — per-platform currency must be reconciled separately, not summed as one figure.",
     "Account maturity assumed 3–12 months (established) per operator statement; exact campaign start dates not yet confirmed from platform data.",
-    "No Google Ads MCP/API tool is available in this environment; the Google Ads data source is recorded as missing and will require an export, screenshots, or a connected credential before that platform can be audited.",
+    "No Google Ads MCP/API tool is available in this environment. A manual CSV export (data/GoogleAds_20260715-20260818.csv, gitignored) was provided instead, covering only the added-Keywords performance report for a single campaign ('DENTPAR'). This is a partial substitute for live API access — no campaign list beyond this one campaign, no ad group/ad/creative data, no Quality Score, no account settings, no conversion-action definitions, and no confirmation of how many campaigns exist in the account were available from this export.",
     "Meta Ads API access verified 2026-08-17: account 982599844175451 ('DPCAds', business 'Dent-Par S.A.') is ACTIVE and queryable. Two other Meta ad accounts are visible under the same access (27443272558634489 — ACTIVE, PYG, no payment method on file; 2237693549690607 — CLOSED, not queryable) but are out of scope unless the operator adds them to account_refs.",
     "Store-visit tracking for the two physical locations is assumed to depend on platform-native store-visit conversion features; eligibility and configuration status are to be confirmed during the audit, not assumed as already set up."
   ],
